@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Usman and Aneeka//Walima Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:usman-aneeka-walima-20270117@invitation
+DTSTAMP:20261221T000000Z
+DTSTART:20270117T083000Z
+SUMMARY:Walima Reception of Dr. Muhammad Usman & Aneeka Hafeez
+LOCATION:Veranda Noir\, Main MPS Road\, Opposite Bloomfield School\, Multan
+DESCRIPTION:Lunch at 1:30 PM Pakistan Standard Time.
+END:VEVENT
+END:VCALENDAR
