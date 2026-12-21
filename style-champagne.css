@@ -165,3 +165,5 @@ html{scroll-padding-top:57px}.header{height:57px;padding:0 17px}.wordmark{font-s
 .opening-photo{background-image:url('assets/stationery-editorial.jpg');background-position:center}
 .letter-art-inner{background-image:url('assets/stationery-editorial.jpg');background-position:85% center}
 @media(max-width:650px){.opening-photo{background-image:url('assets/champagne-florals.jpg');background-position:center 48%}.letter-art-inner{background-position:87% center}}
+/* Keep the opened page readable and the seal accessible even on reduced-motion devices. */
+@media(max-width:650px) and (max-height:680px){.opening{padding-top:23px;padding-bottom:48px}.opening-bismillah{font-size:26px}.opening-content .overline{margin:7px 0 12px}.envelope{width:min(74vw,285px);margin:5px 0 12px}.opening-name{font-size:45px}.open-instruction{margin-top:8px}.plain-link{padding:7px}.opening-bottom{bottom:14px}}

@@ -8,7 +8,7 @@
  if(t){opening.classList.add('opening-now');setTimeout(()=>opening.classList.add('exiting'),t)}
  setTimeout(()=>{opening.hidden=true;body.classList.remove('locked');opening.classList.remove('opening-now','exiting');site.inert=false;document.querySelector('.hero-title').setAttribute('tabindex','-1');document.querySelector('.hero-title').focus({preventScroll:true});},t+(t?800:0))}
  let first=true;try{first=sessionStorage.getItem('walima-seal-v2')!=='opened'}catch{}
- if(first && !location.hash && !reduce)showOpening();else ready();
+ if(first && !location.hash)showOpening();else ready();
  seal.addEventListener('click',()=>closeOpening(true));skip.addEventListener('click',()=>closeOpening(false));
  document.getElementById('replay-opening').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'instant'});showOpening()})
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!opening.hidden)closeOpening(false);if(e.key==='Tab'&&!opening.hidden){let last=skip;if(e.shiftKey&&document.activeElement===seal){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();seal.focus()}}});
