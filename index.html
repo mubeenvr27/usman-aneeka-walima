@@ -2,90 +2,81 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="The Walima reception of Dr. Muhammad Usman and Aneeka Hafeez · 17 January 2027 · Multan.">
-<meta property="og:title" content="Usman & Aneeka | A Walima Invitation"><meta property="og:description" content="Sunday, 17 January 2027 · Veranda Noir, Multan · 1:30 PM"><meta property="og:image" content="https://mubeenvr27.github.io/usman-aneeka-walima/assets/pearl-social.jpg">
-<title>Usman & Aneeka — The Walima</title>
-<link rel="icon" href="assets/favicon-pearl.svg">
-<link rel="stylesheet" href="pearl-editorial.css">
+<meta name="theme-color" content="#f5efe5"><meta name="description" content="Walima invitation of Dr. Muhammad Usman and Aneeka Hafeez · 17 January 2027 · Multan.">
+<meta property="og:title" content="Usman & Aneeka — The Walima"><meta property="og:description" content="Sunday · 17 January 2027 · 1:30 PM · Veranda Noir, Multan"><meta property="og:image" content="https://mubeenvr27.github.io/usman-aneeka-walima/assets/heirloom-social.jpg">
+<title>Usman & Aneeka — The Heirloom Invitation</title>
+<link rel="icon" href="assets/heirloom-icon.svg"><link rel="stylesheet" href="heirloom.css">
 </head>
 <body>
-<div id="opening" class="opening" aria-label="Open your invitation">
- <div class="opening-grain"></div><div class="opening-glow"></div><canvas id="opening-sparkles" class="sparkles" aria-hidden="true"></canvas>
- <button class="motion-toggle open-motion" type="button" aria-pressed="true">Motion on</button>
- <div class="opening-content">
-  <p class="eyebrow opening-heading">An invitation to celebrate</p>
-  <div class="folio" id="folio">
-   <div class="folio-sheet"><div class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><div class="folio-names">Usman <i>&</i> Aneeka</div><div class="line"></div><p class="eyebrow">17 January 2027</p></div>
-   <div class="door left-door"><div class="door-border"></div><div class="door-shine"></div></div><div class="door right-door"><div class="door-border"></div><div class="door-shine"></div></div>
-   <div class="seal"><div class="seal-inner"><span>U<i>&</i>A</span><small>17.01.27</small></div></div>
-   <button class="folio-button" id="folio-button" aria-label="Reveal the invitation"></button>
+<div id="opening" class="opening" role="dialog" aria-modal="true" aria-label="Open the wedding invitation">
+ <div class="table-light"></div><canvas id="petals" aria-hidden="true"></canvas>
+ <div class="intro-top"><span class="mini-monogram">U<i>&</i>A</span><button class="motion-toggle" type="button" aria-pressed="true">Motion on</button></div>
+ <div class="opening-layout">
+  <div class="opening-copy"><div class="eyebrow"><span></span> A celebration of togetherness</div><h1>Usman <i>&</i><br>Aneeka.</h1><div class="opening-rule"></div><p class="intro-sub">You are warmly invited<br>to the Walima reception.</p><p class="opening-date">17 JANUARY 2027 · MULTAN</p>
+   <button type="button" id="open-box" class="primary"><span id="open-label">Open the invitation box</span><span aria-hidden="true">↗</span></button><button type="button" id="skip" class="link-button">View event details directly</button>
   </div>
-  <button class="reveal-button" id="reveal-button">Reveal invitation <span aria-hidden="true">↗</span></button>
-  <p class="opening-caption" id="opening-caption">Sunday · 17 January 2027</p>
+  <div class="stage" id="stage">
+   <div class="box-space" id="box-space">
+    <div class="presentation-box" id="presentation-box">
+     <div class="box-shadow"></div><div class="box-bottom"></div><div class="side side-left"></div><div class="side side-right"></div><div class="side side-front"></div><div class="side side-back"></div>
+     <div class="box-tray">
+      <div class="tray-lining"></div><div class="gold-insert"><div class="foil-shine"></div><span>THE WALIMA</span><div>U<i>&</i>A</div><span>17.01.2027</span></div>
+      <div class="inner-card" id="inner-card"><div class="card-edge"></div><div class="inner-art"></div><div class="inner-caption">Usman <i>&</i> Aneeka<small>17 January 2027</small></div></div>
+      <div class="inner-band"><span></span></div><div class="inner-seal"><span>U<i>&</i>A</span></div>
+     </div>
+     <div class="lid" id="lid"><div class="lid-back"></div><div class="lid-front">
+       <div class="lid-frame"></div><div class="lid-floral"></div><div class="lid-ribbon horizontal"></div><div class="lid-ribbon vertical"></div><div class="ribbon-knot"><i></i><b></b></div><div class="outer-seal"><span>U<i>&</i>A</span><small>17 · 01 · 27</small></div><span class="lid-inscription">WITH LOVE & PRAYERS</span>
+     </div></div>
+    </div>
+   </div>
+   <div class="stage-caption"><span id="stage-hint">Tap to open the handcrafted invitation</span><span class="stage-dot"></span></div>
+  </div>
  </div>
+ <div class="intro-bottom"><span>THE WALIMA RECEPTION</span><span>SUNDAY · 1:30 PM</span></div>
 </div>
 <main id="invitation">
-<header class="nav"><a href="#top" class="wordmark" aria-label="Usman and Aneeka home">U<i>&</i>A</a><div class="nav-right"><button type="button" class="motion-toggle" aria-pressed="true">Motion on</button><a href="#details" class="nav-link">Event details <span>↓</span></a></div></header>
-<section class="hero" id="top">
- <canvas class="sparkles" id="hero-sparkles" aria-hidden="true"></canvas>
- <div class="hero-inner">
-  <div class="hero-copy">
-   <div class="arabic reveal" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-   <p class="eyebrow reveal hero-label"><span></span> The Walima reception</p>
-   <h1><span class="name-mask"><span class="name-line">Dr. Muhammad</span></span><span class="name-mask"><span class="name-line name-usman">Usman</span></span><span class="name-mask"><span class="name-line names-pair"><i>&</i> Aneeka</span></span><span class="name-mask"><span class="name-line name-hafeez">Hafeez</span></span></h1>
-   <p class="hero-sub reveal">With the blessings of Allah, Mr. and Mrs. Muhammad Hussain request the pleasure of your company at the Walima reception of their beloved son.</p>
-   <div class="hero-actions reveal"><a class="button dark" href="#details">Discover the details <span>↘</span></a><span class="hero-date">17 / 01 / 2027</span></div>
-  </div>
-  <div class="hero-art-wrap reveal">
-   <div class="hero-art" id="hero-art"><div class="art-reflection"></div><div class="art-card"><div class="art-rule"></div><p class="eyebrow">Sunday</p><div class="art-date">17<span>.</span></div><p class="eyebrow">January 2027</p><div class="art-rule"></div><span class="art-city">Multan, Pakistan</span></div></div>
-   <div class="art-caption"><span>Usman & Aneeka</span><span>January 2027</span></div>
-  </div>
- </div>
- <a href="#details" class="scroll-cue" aria-label="Scroll to event details"><span></span> Scroll to explore</a>
-</section>
-<section class="countdown-section" aria-labelledby="countdown-title">
- <div class="countdown-intro reveal"><p class="eyebrow">Counting the moments</p><h2 id="countdown-title">Until we <i>celebrate.</i></h2></div>
- <div class="countdown reveal" id="countdown" aria-label="Countdown to the reception">
-  <div class="count-unit"><div class="count-ring" data-unit="days"><span id="days">—</span></div><small>Days</small></div>
-  <div class="count-unit"><div class="count-ring" data-unit="hours"><span id="hours">—</span></div><small>Hours</small></div>
-  <div class="count-unit"><div class="count-ring" data-unit="minutes"><span id="minutes">—</span></div><small>Minutes</small></div>
-  <div class="count-unit"><div class="count-ring" data-unit="seconds"><span id="seconds">—</span></div><small>Seconds</small></div>
- </div>
- <p class="count-end" id="count-end" hidden>The celebration has arrived.</p>
-</section>
-<section class="details section-wrap" id="details">
- <div class="section-heading reveal"><p class="eyebrow">Please join us</p><h2>The <i>occasion.</i></h2></div>
- <div class="details-grid">
-  <article class="detail-card calendar-card reveal">
-   <div class="detail-top"><span class="eyebrow">Save the date</span><span class="mini-icon" aria-hidden="true">◷</span></div>
-   <h3>January <i>2027</i></h3><div class="calendar" aria-label="January 2027, Sunday 17 January highlighted">
-    <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
-    <span class="blank"></span><span class="blank"></span><span class="blank"></span><span class="blank"></span><span>1</span><span>2</span><span>3</span>
-    <span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span class="chosen" aria-label="Sunday January 17, Walima reception">17</span>
-    <span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
+ <header class="nav"><a class="brand" href="#top" aria-label="Usman and Aneeka, top">U<i>&</i>A <small>17.01.27</small></a><div class="nav-links"><a href="#details">The occasion</a><button class="motion-toggle" type="button" aria-pressed="true">Motion on</button><button id="nav-share" class="nav-share" type="button">Share ↗</button></div></header>
+ <section id="top" class="hero">
+  <div class="hero-layout">
+   <div class="art-side reveal" id="art-scene">
+     <div class="art-table"><div class="art-stack" id="art-stack"><div class="gold-back"><span>U<i>&</i>A</span></div><div class="art-paper"><div class="art-photo"></div><div class="paper-name">Usman <i>&</i> Aneeka<span>Sunday, 17 January 2027</span></div></div><div class="art-string"></div><div class="art-seal"><span>U<i>&</i>A</span></div></div></div>
+     <div class="art-bottom"><span>With love & prayers</span><span>17.01.2027</span></div>
    </div>
-   <div class="detail-bottom"><div><strong>Sunday, 17 January</strong><p>Lunch · 1:30 PM PKT</p></div><a class="circle-link" href="walima.ics" download aria-label="Add to calendar" title="Add to calendar">+</a></div>
-   <a href="walima.ics" download class="text-link">Add to calendar <span>↗</span></a>
-  </article>
-  <article class="detail-card venue-card reveal">
-   <div class="detail-top"><span class="eyebrow">The venue</span><span class="mini-icon" aria-hidden="true">⌖</span></div>
-   <div class="venue-image"><div class="venue-glass"><span class="eyebrow">Multan</span><h3>Veranda<br><i>Noir.</i></h3></div></div>
-   <p class="address">Main MPS Road, Opposite Bloomfield School,<br>Multan, Pakistan</p>
-   <div class="venue-actions"><a class="button dark" href="https://www.google.com/maps/search/?api=1&query=Veranda+Noir+Main+MPS+Road+Opposite+Bloomfield+School+Multan+Pakistan" target="_blank" rel="noopener">Get directions <span>↗</span></a><button type="button" id="copy-address" class="button ghost">Copy address</button></div>
-  </article>
- </div>
-</section>
-<section class="closing">
- <div class="closing-inner reveal"><p class="eyebrow">With love & prayers</p><h2>We look forward<br>to <i>seeing you.</i></h2><div class="closing-line"></div>
-  <p class="contact-label">For any assistance, kindly contact</p><div class="contacts"><a href="tel:+923337803105">0333 7803105</a><a href="tel:+923006309952">0300 6309952</a></div>
-  <div class="closing-actions"><button type="button" class="button dark" id="share">Share invitation <span>↗</span></button><a class="button ghost" href="assets/pearl-invitation.jpg" download="Walima_Invitation.jpg">Save card <span>↓</span></a></div>
-  <details class="personalize"><summary>Make it personal <span>+</span></summary><div><label for="guest">Guest's name</label><input id="guest" type="text" maxlength="60" placeholder="e.g. Ahmed & family" autocomplete="off"><button class="button dark" id="guest-link" type="button">Copy personalized link</button><p>The recipient's name will be included in the link.</p></div></details>
- </div>
-</section>
-<footer><span class="wordmark">U<i>&</i>A</span><button id="replay" class="text-link" type="button">Replay opening <span>↻</span></button><span>17 January 2027</span></footer>
+   <div class="hero-copy">
+    <div class="arabic reveal" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+    <p class="eyebrow reveal"><span></span> The Walima reception</p>
+    <h1 class="names"><span><b>Dr. Muhammad</b></span><span><b class="first-name">Usman</b></span><span><b class="ampersand">&</b></span><span><b class="bride-name">Aneeka Hafeez</b></span></h1>
+    <p class="hero-message reveal">Mr. and Mrs. Muhammad Hussain request the pleasure of your company at the Walima reception of their beloved son.</p>
+    <div class="hero-meta reveal"><div><span>SUNDAY</span><strong>17 January 2027</strong></div><div><span>LUNCH AT</span><strong>1:30 PM</strong></div></div>
+    <div class="hero-buttons reveal"><a class="primary" href="#details">Discover the occasion <span>↘</span></a><a class="link-button" href="assets/heirloom-invitation.jpg" download="Walima_Invitation.jpg">Save card ↓</a></div>
+   </div>
+  </div>
+ </section>
+ <section class="count-section"> <div class="count-inner"><div class="count-heading reveal"><div class="eyebrow"><span></span> Until we celebrate</div><h2>Every moment <i>closer.</i></h2></div><div class="countdown reveal" id="countdown">
+ <div class="count-tile"><span id="days">—</span><small>Days</small></div><div class="count-tile"><span id="hours">—</span><small>Hours</small></div><div class="count-tile"><span id="minutes">—</span><small>Minutes</small></div><div class="count-tile"><span id="seconds">—</span><small>Seconds</small></div></div><p id="count-end" hidden>The day has arrived.</p></div></section>
+ <section class="details" id="details">
+  <div class="section-header reveal"><div class="eyebrow"><span></span> Please join us</div><h2>A day to <i>remember.</i></h2></div>
+  <div class="detail-layout">
+    <article class="calendar-card reveal">
+     <div class="card-corners"></div><div class="detail-label"><span>Save the date</span><span>01 / 2027</span></div>
+     <h3>January <i>2027</i></h3>
+     <div class="calendar" aria-label="January 2027 calendar, Sunday 17 highlighted"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span></span><span></span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span class="chosen">17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+     <div class="calendar-footer"><p>Sunday, 17 January<br><small>Lunch at 1:30 PM PKT</small></p><a class="round-button" href="walima.ics" download aria-label="Add event to calendar">+</a></div><a class="link-button" href="walima.ics" download>Add to calendar ↗</a>
+    </article>
+    <article class="venue-card reveal">
+     <div class="venue-foil"></div><div class="card-corners"></div><div class="detail-label"><span>The venue</span><span>Multan</span></div><div class="venue-gold-line"></div><div class="venue-name"><p>Join us at</p><h3>Veranda<br><i>Noir.</i></h3></div><p class="address">Main MPS Road, Opposite Bloomfield School,<br>Multan, Pakistan</p><div class="venue-actions"><a href="https://www.google.com/maps/search/?api=1&query=Veranda+Noir+Main+MPS+Road+Opposite+Bloomfield+School+Multan+Pakistan" target="_blank" rel="noopener" class="primary">Get directions ↗</a><button id="copy-address" type="button" class="link-button">Copy address</button></div>
+    </article>
+  </div>
+ </section>
+ <section class="closing">
+  <div class="closing-paper reveal"><div class="closing-seal"><span>U<i>&</i>A</span></div><div class="eyebrow"><span></span> With love & prayers <span></span></div><h2>Your presence<br>is our <i>joy.</i></h2><p class="closing-note">We look forward to celebrating this special day with you.</p><div class="contact-line"></div><p class="contact-label">FOR ANY ASSISTANCE</p><div class="contacts"><a href="tel:+923337803105">0333 7803105</a><a href="tel:+923006309952">0300 6309952</a></div><div class="closing-actions"><button class="primary" id="share" type="button">Share on WhatsApp ↗</button><a href="assets/heirloom-invitation.jpg" download="Walima_Invitation.jpg" class="secondary">Save invitation ↓</a></div>
+    <details class="personalize"><summary>Personalize an invitation link <span>+</span></summary><div><label for="guest">Guest's name</label><input id="guest" type="text" maxlength="60" placeholder="e.g. Ahmed & family"><button class="primary" id="guest-link" type="button">Copy personalized link</button><p>Only the name is included in the URL; no RSVP or guest details are stored.</p></div></details>
+  </div>
+ </section>
+ <footer><a class="brand" href="#top">U<i>&</i>A</a><button id="replay" type="button" class="link-button">Replay the unboxing ↻</button><span>17 January 2027 · Multan</span></footer>
 </main>
-<div class="toast" id="toast" role="status"></div>
-<noscript><style>#opening{display:none}#invitation{visibility:visible} .reveal{opacity:1!important;transform:none!important}.name-line{transform:none!important}</style><p style="position:fixed;bottom:0;background:white;padding:8px;z-index:1000">Please enable JavaScript for animation and interactive features.</p></noscript>
-<script src="pearl-editorial.js"></script>
+<div id="toast" role="status"></div>
+<noscript><style>#opening{display:none}.reveal,.names b{opacity:1!important;transform:none!important}</style></noscript>
+<script src="heirloom.js"></script>
 </body>
 </html>
