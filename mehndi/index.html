@@ -35,7 +35,7 @@ body,button,input,a{-webkit-text-stroke:.013em currentColor;paint-order:stroke f
 body{background:#fbf8ef;color:#214b41}
 .opening,.art-table,.closing{background-image:radial-gradient(ellipse at 8% 12%,#eeb6b166,transparent 26%),radial-gradient(ellipse at 96% 90%,#b5c6a882,transparent 34%),linear-gradient(120deg,#e9e6c9,#fcf7e7 45%,#c8d4b5)}
 .opening:before{background:linear-gradient(90deg,#fff9edbd,#fff7e84c 55%,#c0d1aa28)}
-.opening:after{content:"";position:absolute;width:51%;height:100%;right:0;bottom:0;z-index:-2;background:var(--card) bottom center/cover;mask-image:linear-gradient(90deg,transparent,#0008 40%,#0009);opacity:.18;pointer-events:none}
+.opening:after{content:"";position:absolute;width:51%;height:100%;right:0;bottom:0;z-index:-2;background:var(--card) bottom right/180% auto no-repeat;mask-image:linear-gradient(90deg,transparent,#0008 40%,#0009);opacity:.18;pointer-events:none}
 .table-light{background:radial-gradient(ellipse at 65% 38%,#fff8d4ab,transparent 59%)}
 .opening-copy h1,.names,.mini-monogram,.brand,.arabic,.hero-meta strong,.calendar-card h3,.closing-paper h2,.count-heading h2,.section-header h2{color:#214b41}
 .opening-copy h1 i,.names .ampersand,.mini-monogram i,.brand i,h2 i,h3 i{color:#a47b3f}
@@ -57,7 +57,7 @@ body{background:#fbf8ef;color:#214b41}
 .inner-card{background:#fff9ec;padding:4px;inset:3% 19% 3% 3%}
 .inner-art{height:100%;background:var(--card) center/contain no-repeat;border:none}
 .art-table{background-image:radial-gradient(ellipse at 9% 5%,#dcb1a4aa,transparent 32%),radial-gradient(ellipse at 100% 88%,#95aa80,transparent 50%),linear-gradient(120deg,#ede6cb,#f5f0de 55%,#c2d1aa)}
-.art-table:before{content:"";position:absolute;inset:0;background:var(--card) bottom right/cover;opacity:.13;mask-image:linear-gradient(140deg,transparent,#000 80%);pointer-events:none}
+.art-table:before{content:"";position:absolute;inset:0;background:var(--card) bottom right/235% auto no-repeat;opacity:.20;mask-image:linear-gradient(140deg,transparent,#000 80%);pointer-events:none}
 .art-stack{aspect-ratio:.60;width:min(62%,350px)}
 .art-paper{padding:7px}
 .art-photo{height:100%;background:var(--card) center/contain no-repeat;border:0}
@@ -76,11 +76,11 @@ body{background:#fbf8ef;color:#214b41}
 .closing{background-image:radial-gradient(ellipse at 10% 10%,#e9b6a3,transparent 32%),linear-gradient(120deg,#e9e9ce,#f7f1e2 45%,#9cbd92)}
 .closing-paper{background:linear-gradient(135deg,#fffaf0,#e9edda);box-shadow:0 12px 0 #c2c9a9,0 26px 50px #2b493b48,inset 0 0 0 6px #fff9eb}
 #toast{background:#214b41}.guest-greeting{color:#486f52}
-@media(max-width:650px){.opening{background-image:radial-gradient(ellipse at 0% 95%,#f0b7a6a1,transparent 40%),linear-gradient(145deg,#fff8e8,#e3e8c9)}.opening:after{width:100%;height:60%;opacity:.14}.opening:before{background:linear-gradient(180deg,#fff9ebaa,transparent)}.art-table{background-image:radial-gradient(ellipse at 0% 0%,#e4b7ada6,transparent 35%),linear-gradient(145deg,#f9f1db,#c8d8b5)}.art-stack{width:min(65%,260px)}.art-table{height:clamp(405px,115vw,540px)}.venue-name h3{font-size:clamp(53px,13vw,82px)}.closing{background-image:linear-gradient(145deg,#f4dac7,#e8ead1,#abc79e)}}
+@media(max-width:650px){.opening{background-image:radial-gradient(ellipse at 0% 95%,#f0b7a6a1,transparent 40%),linear-gradient(145deg,#fff8e8,#e3e8c9)}.opening:after{width:100%;height:60%;background-size:250% auto;opacity:.19}.opening:before{background:linear-gradient(180deg,#fff9ebaa,transparent)}.art-table{background-image:radial-gradient(ellipse at 0% 0%,#e4b7ada6,transparent 35%),linear-gradient(145deg,#f9f1db,#c8d8b5)}.art-stack{width:min(65%,260px)}.art-table{height:clamp(405px,115vw,540px)}.venue-name h3{font-size:clamp(53px,13vw,82px)}.closing{background-image:linear-gradient(145deg,#f4dac7,#e8ead1,#abc79e)}}
 </style>
 </head>
 <body>
-<div id="opening" class="opening" role="dialog" aria-modal="true" aria-label="Open the wedding invitation">
+<div id="opening" class="opening" role="dialog" aria-modal="true" aria-label="Open the Mehndi invitation">
  <div class="table-light"></div><canvas id="petals" aria-hidden="true"></canvas>
  <div class="intro-top"><span class="mini-monogram">U<i>&</i>A</span><button class="motion-toggle" type="button" aria-pressed="true">Motion on</button></div>
  <div class="opening-layout">
